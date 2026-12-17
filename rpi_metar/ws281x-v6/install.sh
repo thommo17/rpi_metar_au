@@ -169,5 +169,11 @@ echo ""
 echo "========================================"
 echo " Installation successful!"
 echo " WS2812B-V6 compatibility enabled."
-echo " No reboot required."
+echo ""
+echo " Raspberry Pi will reboot in 10 seconds."
+echo " Your SSH connection will disconnect."
 echo "========================================"
+
+sleep 10
+sync
+systemctl reboot
