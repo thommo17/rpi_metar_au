@@ -11,7 +11,7 @@ SERVICE="rpi_metar.service"
 BACKUP="/opt/ws281x-original-backup"
 
 # Replace these with your GitHub wheel URL and SHA256
-WHEEL_URL="YOUR_GITHUB_RAW_WHEEL_URL"
+WHEEL_URL="https://github.com/thommo17/rpi_metar_au/blob/Main/rpi_metar/ws281x-v6/rpi_ws281x-4.3.4-cp37-cp37m-linux_armv6l.whl"
 WHEEL_SHA256="e2c0ff798b792ff9d044554fd8b34d85f448786aa7710b9f21d48fa1d19cd290"
 
 if [ "$EUID" -ne 0 ]; then
