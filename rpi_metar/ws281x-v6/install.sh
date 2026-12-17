@@ -174,6 +174,7 @@ echo " Raspberry Pi will reboot in 10 seconds."
 echo " Your SSH connection will disconnect."
 echo "========================================"
 
+
 sleep 10
 sync
 systemctl reboot
